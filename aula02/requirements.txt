@@ -1,0 +1,6 @@
+numpy==2.5.5
+pandas==3.1.2
+python-dateutil==4.0.0
+tzdata==2026.6
+
+# se estiver usando o terminal  powershell, não precisa escrever source venv/Scripts/activate, apenas venv/Scripts/activate.
