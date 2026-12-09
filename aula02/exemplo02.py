@@ -41,3 +41,10 @@ q3 = np.quantile(array_custo_total, 0.75) # Calcula o terceiro quartil (75%) dos
 print(f'\n\nQ1: {q1}')
 print(f'\n\nQ2: {q2}')
 print(f'\n\nQ3: {q3}')
+
+print(f'\n\nProdutos com mais custos')
+print(df_planilha_de_custos[df_planilha_de_custos['Custo Total (R$)'] > q3]) # Exibe os produtos cujo custo total é maior que o terceiro quartil (Q3), ou seja, os produtos com custos mais altos.  
+
+print(f'\n\nProdutos com menos custos')
+print(df_planilha_de_custos[df_planilha_de_custos['Custo Total (R$)'] < q1]) # Exibe os produtos cujo custo total é menor que o primeiro quartil (Q1), ou seja, os produtos com custos mais baixos. 
+      
