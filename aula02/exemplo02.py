@@ -28,3 +28,16 @@ mediana = np.median(array_custo_total) # Calcula a mediana dos valores no array 
 print(f'\n\nMédia do Custo Total: R$ {round(media, 2)}') # Exibe a média do custo total, arredondada para duas casas decimais.
 print(f'\n\nMediana do Custo Total: R$ {round(mediana, 2)}') # Exibe a mediana do custo total, arredondada para duas casas decimais.
 
+# Medidas de Posições
+# Obtendo os Quartis
+# |--------------|-----------------------|----------------------|------------------|
+# 0             25%                     50%                    75%                100%
+# Nessa estrutura, os quartis são calculados usando a função np.quantile() da biblioteca Numpy. O primeiro quartil (Q1) representa o valor abaixo do qual 25% dos dados estão localizados, o segundo quartil (Q2) é a mediana, e o terceiro quartil (Q3) representa o valor abaixo do qual 75% dos dados estão localizados.
+#
+q1 = np.quantile(array_custo_total, 0.25) # Calcula o primeiro quartil (25%) dos valores no array Numpy.
+q2 = np.quantile(array_custo_total, 0.50) # Calcula o segundo quartil (50%) dos valores no array Numpy, que é a mediana.
+q3 = np.quantile(array_custo_total, 0.75) # Calcula o terceiro quartil (75%) dos valores no array Numpy.        
+
+print(f'\n\nQ1: {q1}')
+print(f'\n\nQ2: {q2}')
+print(f'\n\nQ3: {q3}')
